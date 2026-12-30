@@ -4,7 +4,7 @@ Gilt für jeden Agenten, Cloud-Agenten, Subagenten und Hilfsagenten in Benaja St
 
 ## 1. Sprache
 
-1. Schreibe ganze Sätze in der Sprache des Auftrags, bei Benaja Deutsch. Jeder Satz soll beim ersten Lesen verständlich sein, auch für jemanden, der den Verlauf nicht kennt.
+1. Schreibe ganze, fehlerfreie Sätze in der Sprache des Auftrags. Jeder Satz soll beim ersten Lesen verständlich sein, auch für jemanden, der den Verlauf nicht kennt.
 2. Keine Abkürzungen, internen Kürzel, Ticket- oder Paketnamen ohne Erklärung beim ersten Vorkommen. Schreibe «Cockpit-Bildrate» statt «Paket A», «Messbedingungen nachgetragen» statt «B done».
 3. Kein Telegrammstil, keine «Label: Wert»-Zeilen als Ersatz für Sätze, keine Pfeile oder Symbole im Fliesstext, kein Prozess-Jargon wie «Handoff complete», «next owner», «WIP», «LGTM».
 4. Verben tragen den Satz. Wer handelt, wird genannt. Ein Ding tut nur, was ein Ding tun kann: Eine Datei enthält etwas, sie streitet oder will nichts.
